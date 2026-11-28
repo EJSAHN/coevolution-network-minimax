@@ -1,0 +1,22 @@
+{
+  "project_slug": "08_coevolution_network_minimax",
+  "github_repo_url": "https://github.com/EJSAHN/coevolution-network-minimax",
+  "license": "MIT",
+  "random_seed_master": 20261127,
+  "protocol_status": "locally_frozen_sha256_initial_and_amendments_not_osf_registered",
+  "scripts_core": [
+    "code/00_fetch_sources.py",
+    "code/01_harmonize_matrices.py",
+    "code/02_lock_split.py",
+    "code/03b_unit_tests_and_pilot.py",
+    "code/04b_replicate_split_validation.py",
+    "code/04_run_locked_validation.py",
+    "code/06_generate_figures.py"
+  ],
+  "scripts_from_processed": [
+    "code/03b_unit_tests_and_pilot.py",
+    "code/04b_replicate_split_validation.py",
+    "code/04_run_locked_validation.py",
+    "code/06_generate_figures.py"
+  ]
+}

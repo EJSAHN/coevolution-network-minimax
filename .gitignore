@@ -1,0 +1,16 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Downloaded third-party raw archives (re-fetched and SHA-256 verified by code/00_fetch_sources.py)
+data/raw/*.zip
+data/raw/*.xlsx
+data/raw/*.csv
+
+# Office / OS temporary files
+~$*.docx
+~$*.xlsx
+.DS_Store
+Thumbs.db

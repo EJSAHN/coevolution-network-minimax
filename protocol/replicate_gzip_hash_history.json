@@ -1,0 +1,11 @@
+{
+  "file": "data/processed/replicate_observations_N40.csv.gz",
+  "previous_gzip_sha256_in_protocol_v4": "d411ad0a0c56fad1af4cd549f32a46484cd4bdd9d11c69f47668804fc37425e7",
+  "current_deterministic_gzip_sha256": "2ee41c115f89dbbdb1caf58eb60cf3a2bdd76280dcd571d35c3300846267ad53",
+  "decompressed_csv_sha256": "2348eed52320fd1c239943a0cfca045fa7f2fef4527ebb80ddfed05a8519146f",
+  "n_rows": 112567,
+  "n_matrices": 40,
+  "n_cells": 17990,
+  "decompressed_content_unchanged": true,
+  "reason": "Earlier builds used pandas default gzip compression, which embeds the file modification timestamp in the gzip header and changes the archive SHA-256 across rebuilds even for byte-identical CSV payloads. To make the archive hash permanently reproducible, code/04b_replicate_split_validation.py was updated to write gzip with mtime=0 and compresslevel=9 while preserving protocol/protocol_v4_revision_amendment.json unmodified."
+}

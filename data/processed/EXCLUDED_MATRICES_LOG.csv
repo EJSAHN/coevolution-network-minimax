@@ -1,0 +1,17 @@
+candidate_source,license,parasite,host,exclusion_reason
+everhartlab/SscPhenoProj (E-I),GitHub MIT,Sclerotinia sclerotiorum,Glycine max / Phaseolus vulgaris,P <= 2 pathogen isolates per cultivar trial (fails P >= 4)
+Billaud et al. (2024) 10.57745/3MN2BU,Etalab-2.0,Phytophthora capsici & PVY,Capsicum annuum,Single pathogen isolate assayed across 2 temperatures (P = 1; fails P >= 4)
+Saville/Martin 10.5061/dryad.m7n7f,CC0-1.0,Phytophthora infestans,Solanum tuberosum & S. lycopersicum,Only H = 2 host cultivars Bintje and Marmande (fails H >= 4)
+Meaden/Koskella 10.5061/dryad.v444t,CC0-1.0,Pseudomonas syringae,Arabidopsis thaliana & tomato,Only H = 2 assay plant species (fails H >= 4)
+Leclerc et al. 10.5061/dryad.g108557,CC0-1.0,Phytophthora infestans,Solanum tuberosum,"Only H = 3 cultivars x P = 2 strains (fails H >= 4, P >= 4)"
+Masini et al. 10.5061/dryad.8pb0b1f,CC0-1.0,Phytophthora infestans,Solanum dulcamara,Single isolate across spore concentration levels (P = 1; fails P >= 4)
+Laine 10.5061/dryad.dm88t,CC0-1.0,Podosphaera plantaginis,Plantago lanceolata,85.7% missing entries (198/231 sparse cross design; fails complete-matrix rule)
+Susi et al. 10.5061/dryad.v150f,CC0-1.0,Podosphaera plantaginis,Plantago lanceolata,Only P = 3 strain treatments (fails P >= 4)
+Laine 10.5061/dryad.5h9s7,CC0-1.0,Podosphaera plantaginis,Plantago lanceolata,Field coinfection prevalence / population summary without complete HxP matrix
+Caseys et al. (2021) Solanum subset,CC0-1.0,Botrytis cinerea,Solanum spp.,Overlaps Moury Matrix 9 (Soltis et al. 2019); excluded to prevent duplicate pathosystem weight
+Moury et al. (2021) Matrix 17b,CC-BY-4.0,Phytophthora capsici,Capsicum annuum,Zero-trimmed subset of Moury Matrix 17 already included in full
+Alternaria 10.5281/zenodo.10677944,CC-BY-4.0,Alternaria alternata,Citrus reticulata / Ceratonia siliqua,Only H = 3 host varieties with 66.7% missing cells (fails H >= 4)
+Rhynchosporium 10.5061/dryad.0h887,CC0-1.0,Rhynchosporium commune,In vitro agar,Temperature growth assay without host genotypes (not an HxP matrix)
+Doumayrou 10.5061/dryad.5mh88,CC0-1.0,Cauliflower mosaic virus,Brassica rapa / Arabidopsis thaliana,Single host genotype per species across isolates (fails H >= 4)
+Coffee 10.5061/dryad.4j0zpc8d6,CC0-1.0,Cercospora coffeicola,Coffea arabica,Single natural inoculum across evaluation dates (P = 1; fails P >= 4)
+Gaborieau et al. mdmparis/coli_phage_interactions_2023,Unspecified,Coliphages,Escherichia coli,Repository lacks an explicit open data license file; omitted in favor of CC0 Gurney et al. (2017)

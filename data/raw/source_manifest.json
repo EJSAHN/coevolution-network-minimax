@@ -1,0 +1,101 @@
+[
+  {
+    "source_id": "moury2021_zenodo",
+    "filename": "moury2021_Uploaded_Zenodo_06_08_21.zip",
+    "canonical_dataset_doi": "10.5281/zenodo.5167270",
+    "primary_paper_doi": "10.24072/pcjournal.51",
+    "download_url": "https://zenodo.org/api/records/5167270/files/Uploaded_Zenodo_06_08_21.zip/content",
+    "license": "CC-BY-4.0",
+    "citation": "Moury et al. (2021) Peer Community Journal 1:e44",
+    "bytes": 947653,
+    "sha256": "95f197487961d2b67dea8aa6e8506b6e6a8b6b7a4ef212324df1f3b5806c464f"
+  },
+  {
+    "source_id": "caseys2021_dryad",
+    "filename": "caseys2021_Caseys_2021.zip",
+    "canonical_dataset_doi": "10.25338/B8Z91N",
+    "primary_paper_doi": "10.1093/g3journal/jkab175",
+    "download_url": "https://zenodo.org/api/records/4768042/files/Caseys_2021.zip/content",
+    "license": "CC0-1.0",
+    "citation": "Caseys et al. (2021) G3 Genes|Genomes|Genetics 11:jkab175",
+    "bytes": 11538256,
+    "sha256": "35c63ad44e53491ba0b68a72869c3668d98ac290f8471d5a806f12be5826dff9"
+  },
+  {
+    "source_id": "dutta2021_dryad",
+    "filename": "dutta2020_Dutta_et_al_2020_phenotypic_Dataset.csv",
+    "canonical_dataset_doi": "10.5061/dryad.j3tx95x9m",
+    "primary_paper_doi": "10.1111/eva.13117",
+    "download_url": "https://zenodo.org/api/records/4110942/files/Dutta_et_al_2020_phenotypic_Dataset.csv/content",
+    "license": "CC0-1.0",
+    "citation": "Dutta et al. (2021) Evolutionary Applications 14:335-347",
+    "bytes": 429340,
+    "sha256": "a72ffb0a00c0bd47c49726523eac929a9b89e3291bc626da8e9793238dd1efd5"
+  },
+  {
+    "source_id": "usda_adc_macrophomina",
+    "filename": "usda_adc_macrophomina_data2023-04-18.xlsx",
+    "canonical_dataset_doi": "10.15482/USDA.ADC/28347167.v1",
+    "primary_paper_doi": "10.1094/PDIS-10-24-2230-RE",
+    "download_url": "https://ndownloader.figshare.com/files/53615105",
+    "license": "CC0-1.0",
+    "citation": "Mengistu et al. (2025) Plant Disease 109:2102-2113",
+    "bytes": 1434082,
+    "sha256": "0961436bacefa89a0f50ee265af1de6c424a55bf400de878a2e69a63a675b0b4"
+  },
+  {
+    "source_id": "blatnik2022_zenodo",
+    "filename": "blatnik2022_WP3_Plants_11_1319.xlsx",
+    "canonical_dataset_doi": "10.5281/zenodo.5521310",
+    "primary_paper_doi": "10.3390/plants11101319",
+    "download_url": "https://zenodo.org/api/records/5521310/files/WP3%20Blatnik%20et%20al%202022_Plants%2011_1319.xlsx/content",
+    "license": "CC-BY-4.0",
+    "citation": "Blatnik et al. (2022) Plants 11:1319",
+    "bytes": 64681,
+    "sha256": "bb9bafc0f31f6e6f2118816197992fabc37d104693d1d2f22a69b73bcccfcf9e"
+  },
+  {
+    "source_id": "laine2018_dryad",
+    "filename": "laine_gh337n5_EvolLett.xlsx",
+    "canonical_dataset_doi": "10.5061/dryad.gh337n5",
+    "primary_paper_doi": "10.1002/evl3.48",
+    "download_url": "https://zenodo.org/api/records/5012428/files/Laine&Makinen_EvolLett_Data.xlsx/content",
+    "license": "CC0-1.0",
+    "citation": "Laine & Makinen (2018) Evolution Letters 2:126-133",
+    "bytes": 58235,
+    "sha256": "9e8f397e49e31e90a149d1e6b429fa435256c09222fc99ede9c0c5a46e80ee10"
+  },
+  {
+    "source_id": "ruud2019_dryad",
+    "filename": "parastag_307cm0h_Phenotype_data.xlsx",
+    "canonical_dataset_doi": "10.5061/dryad.307cm0h",
+    "primary_paper_doi": "10.3835/plantgenome2018.12.0105",
+    "download_url": "https://zenodo.org/api/records/3875480/files/Ruud%20et%20al%20GWAS%20-%20Phenotype%20data.xlsx/content",
+    "license": "CC0-1.0",
+    "citation": "Ruud et al. (2019) The Plant Genome 12:180105",
+    "bytes": 62485,
+    "sha256": "9587c6a36d6624333736f8de787a05d34912b6e7e87fb0c010b3d72df543cbca"
+  },
+  {
+    "source_id": "hillung2014_dryad",
+    "filename": "tev_h443d_Raw_fitness_data.xlsx",
+    "canonical_dataset_doi": "10.5061/dryad.h443d",
+    "primary_paper_doi": "10.1111/evo.12458",
+    "download_url": "https://zenodo.org/api/records/4958372/files/Raw%20fitness%20data.xlsx/content",
+    "license": "CC0-1.0",
+    "citation": "Hillung et al. (2014) Evolution 68:2467-2480",
+    "bytes": 217222,
+    "sha256": "a12879ae0235378b77cdf413e6d1f3b26554899b2eee1c6fcb3a05ba5f3ab13e"
+  },
+  {
+    "source_id": "gurney2017_dryad",
+    "filename": "phage_5dk27_Matrix_data_and_code.zip",
+    "canonical_dataset_doi": "10.5061/dryad.5dk27",
+    "primary_paper_doi": "10.1111/mec.14008",
+    "download_url": "https://zenodo.org/api/records/4991777/files/Matrix_data_and_code.zip/content",
+    "license": "CC0-1.0",
+    "citation": "Gurney et al. (2017) Molecular Ecology 26:1764-1777",
+    "bytes": 56881,
+    "sha256": "1f4990ec0db980f85554eb5dea5d2008e34cef2e9d06eff884b2975e1895bff0"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "protocol_version": "v4.0_final_post_independent_v3_audits_amendment",
+  "amended_at_utc": "2026-11-28T04:34:42Z",
+  "v1_protocol_sha256": "5ae3ccc277d8824a42d9538773fdd94690d286ed9c50c3e396edd88f135f94e1",
+  "split_lock_sha256": "4a143380e89190daadd550b6bcc58339f96120e020031a2a43daade9149f8db6",
+  "v2_amendment_sha256": "28ef2007d462324197e2c5d7fbbe6b2af8fa4b5d851163897f3e76011a76b774",
+  "v3_amendment_sha256": "d97d8327b870f15c4423f4503de31f2d57a4258ad1e285e2a6b60c1604a2b0ec",
+  "replicate_observations_N40_sha256": "d411ad0a0c56fad1af4cd549f32a46484cd4bdd9d11c69f47668804fc37425e7",
+  "transparency_statement": "Original v1 pre-analysis protocol, split lock, and v2/v3 amendments remain preserved unmodified on disk. This v4 amendment records all final mathematical, calibration, biological-unit replicate-split, exclusion, and offline-reproducibility corrections motivated by two independent post-v3 audits.",
+  "v4_corrections": [
+    "1. Fixed balanced zero-main-effect block NoneType bug in fit_monotone_additive_model by initializing best_Mhat to the constant grand mean (valid feasible monotone fit with SSE = y_var), matched max_iter=35 identically on observed and null PAVA fits, and added both 4x4 and 8x8 balanced block positive controls to UT2.",
+    "2. Distinguished strictly-increasing 2x2 rank-crossover invariance (exact_2x2_crossover_stats) from monotone-link-adjusted residual modularity (Q_mono, renamed from 'monotone-link-invariant'), explicitly documenting scale sensitivity under nonlinear re-transformations and expanding UT2 with multi-regime negative-control stress tests (homoskedastic 30-trial exact 95% CI [0.1%, 17.2%], latent logistic/cloglog/lognormal noise, Binomial(10, T)/10, and block-heteroskedastic Gaussian) showing non-exchangeable FPR inflation (up to 20%-30%) and clarifying that noiseless 7/7 Q_mono_z=0 holds by definition of the zero-crossover gate.",
+    "3. Excluded published logistic-fit model matrices Podosphaera xanthii moury_M10 and moury_M11 (data_origin_type = main_effect_logistic_fit_published; 0 strict crossovers, raw-scale logit interaction shares ~10^-19, absent from Moury raw replicate workbook) from primary experimental held-out inference (primary held-out K=12 experimental species, N=39 matrices; 47 experimental plant matrices across 16 species), retaining them explicitly as published-model negative controls and in a K=13 sensitivity table.",
+    "4. Rebuilt 04b_replicate_split_validation.py with zero singleton copying (greedily removing rows/cols with n < 2 so 100% of retained cells across all N=40 matrices satisfy min_reps >= 2), true biological replicate units (Hillung Biological Replicate averaging 3 qPCR technical reps; Blatnik Glass jar; Dutta Replication greenhouse blocks; USDA inoculated Stem 1-3 excluding uninoculated control Stem=='C'; Caseys IndPlant; Laine Replicate; Moury Experimenter/row replicates), monotone-adjusted split-half reliability r_mono(A, B) immune to the pure-logistic curvature trap (UT6: r_lin=+0.963 -> r_mono=+0.194), three matched replicate-noise controls (variance-calibrated Gaussian, additive + within-cell residual bootstrap, and pure monotone-nonlinear + within-cell residual bootstrap), strictly disjoint 3-way splits (min_reps >= 3), post-hoc cutoff sensitivity curve (r_mono >= 0.00..0.70), and species-level primary reporting for m_cross_joint(Half A) -> Half B.",
+    "5. Exported compact long-form biological replicate observations (data/processed/replicate_observations_N40.csv.gz + .sha256) and wired 04b_replicate_split_validation.py into run_all.py --from-processed so offline clean-room runs recompute all N=40 replicate-split analyses from scratch rather than reusing stored CSVs.",
+    "6. Removed internal audit/version jargon from manuscript prose and Table 2 (using solely 'Pre-specified' vs 'Exploratory'), elevated the replicate-split worst-case gain vs mean-disease burden trade-off (-0.032 across 14/14 species) to a central finding, reported exact Q_mono significance criteria (z>1.96, P<=0.05, P<=0.025) separately, tightened Abstract strictly below 195 whitespace words, and synchronized Dutta/Mengistu/Laine citations in 00_fetch_sources.py."
+  ],
+  "v4_parameters": {
+    "primary_heldout_experimental_species": 12,
+    "primary_heldout_experimental_matrices": 39,
+    "published_logistic_fit_negative_controls": [
+      "moury_M10",
+      "moury_M11"
+    ],
+    "q_mono_pava_max_iter_obs_and_null_matched": 35,
+    "replicate_split_min_bio_units_per_cell": 2,
+    "replicate_split_controls": [
+      "additive_plus_variance_calibrated_gaussian",
+      "additive_plus_within_cell_residual_bootstrap",
+      "monotone_nonlinear_plus_within_cell_residual_bootstrap"
+    ],
+    "replicate_split_stratification_status": "post_hoc_exploratory_with_full_cutoff_curve_and_disjoint_3way_check"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "Figure1": {
+    "width_in": 6.146,
+    "height_in": 5.179,
+    "min_font_pt": 6.2,
+    "min_font_text": "Forbidden",
+    "panel_letters": {
+      "A": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "B": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "C": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "D": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      }
+    },
+    "png_exists": true,
+    "pass": true
+  },
+  "Figure2": {
+    "width_in": 5.566,
+    "height_in": 5.114,
+    "min_font_pt": 6.0,
+    "min_font_text": "r_mono: +0.40 vs +0.07 (P_w=0.0017)",
+    "panel_letters": {
+      "A": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "B": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "C": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "D": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      }
+    },
+    "png_exists": true,
+    "pass": true
+  },
+  "Figure3": {
+    "width_in": 5.461,
+    "height_in": 5.527,
+    "min_font_pt": 6.0,
+    "min_font_text": "Pure logistic",
+    "panel_letters": {
+      "A": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "B": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "C": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "D": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      }
+    },
+    "png_exists": true,
+    "pass": true
+  },
+  "Figure4": {
+    "width_in": 5.865,
+    "height_in": 5.354,
+    "min_font_pt": 6.0,
+    "min_font_text": "Nested",
+    "panel_letters": {
+      "A": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "B": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "C": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      },
+      "D": {
+        "size": 14.0,
+        "font": "Arial-BoldMT"
+      }
+    },
+    "png_exists": true,
+    "pass": true
+  }
+}

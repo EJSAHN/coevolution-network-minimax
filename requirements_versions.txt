@@ -1,0 +1,12 @@
+# Exact runtime versions tested for offline and full reproduction
+# Python 3.10.19 (Windows AMD64)
+numpy==2.2.6
+scipy==1.15.2
+pandas==2.3.3
+scikit-learn==1.7.2
+statsmodels==0.14.6
+matplotlib==3.10.8
+openpyxl==3.1.5
+python-docx==1.2.0
+PyMuPDF==1.26.7
+requests==2.32.5

@@ -1,0 +1,64 @@
+{
+  "protocol_version": "1.0.0",
+  "registration_disclosure": "Locally frozen SHA-256 pre-analysis protocol (not externally registered on OSF).",
+  "split_lock_sha256": "4a143380e89190daadd550b6bcc58339f96120e020031a2a43daade9149f8db6",
+  "random_seed_master": 20261127,
+  "normalization": "min_max_0_1_primary_with_native_nonnegative_and_int9_sensitivities",
+  "log_multiplicative_eps": [
+    0.01,
+    0.05
+  ],
+  "modularity_null_permutations": 200,
+  "binary_curveball_permutations": 120,
+  "virulence_cost_permutations": 200,
+  "binary_thresholds": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "binary_regime_z_threshold": 1.96,
+  "primary_inference_unit": "parasite_species_cluster",
+  "n_pilot_clusters": 4,
+  "n_heldout_clusters": 13,
+  "primary_test": "exact_two_sided_sign_flip_permutation_and_wilcoxon_signed_rank",
+  "confirmatory_hypotheses": {
+    "H1_additive_nestedness_and_collapse": {
+      "H1a": "Additive main-effect variance share eta2_main positively predicts raw quantitative nestedness (WNODF and WINE) across held-out parasite-species clusters (Spearman rho > 0).",
+      "H1b": "Removing additive main effects collapses quantitative nestedness (WNODF_raw - WNODF_gamma_pos > 0 and WINE_raw - WINE_gamma_pos > 0; exact sign-flip test across K=13 held-out clusters)."
+    },
+    "H2_hidden_residual_modularity": {
+      "H2": "Signed interaction-residual modularity z-score (Q_signed_resid_z) exceeds raw-matrix modularity z-score (Q_raw_z) and detects hidden modular GxG structure above zero (exact sign-flip test across K=13 held-out clusters)."
+    },
+    "H3_threshold_phase_transition": {
+      "H3": "Thresholding continuous matrices across theta in [0.10, 0.90] induces non-trivial binary topological classification flips (Nested vs Modular vs Compound vs Non-significant) and large z-score spans under degree-preserving Curveball nulls."
+    },
+    "H4_minimax_host_diversity_advantage": {
+      "H4a": "Minimax host-diversity advantage delta_mix > 0 occurs across held-out clusters (exact sign-flip test > 0) whenever crossover GxG overcomes dominant-host main-effect advantage.",
+      "H4b": "Relative minimax buffering (rel_buffering) and delta_mix increase monotonically with residual interaction share eta2_gxg and residual modularity (Spearman rho > 0 across K=13 clusters)."
+    },
+    "H5_virulence_cost_decomposition_and_ecology": {
+      "H5a": "Raw positive host-breadth vs virulence correlation r(B, V_raw) is primarily driven by the additive pathogen main-effect covariance component c_beta, whereas null-calibrated residual specificity correlation delta_r_breadth_gamma_adj removes the main-effect inflation.",
+      "H5b": "Exploratory/stratified comparison across pathogen trophic modes (biotroph, hemibiotroph, necrotroph), pathogen taxa, host life histories (annual vs perennial, crop vs wild), and cross-kingdom bacteria-phage comparator."
+    }
+  },
+  "sensitivity_analyses": [
+    "pathosystem_level_K_patho",
+    "microbial_pathogens_only_excluding_insect_and_nematode",
+    "external_non_moury_only_replication",
+    "within_row_variance_preserving_residual_null",
+    "native_nonnegative_minimax_buffering",
+    "moury_int9_discretization",
+    "auxiliary_bacteria_phage_cross_kingdom_comparator"
+  ],
+  "unit_tests_verified_before_freeze": {
+    "UT1": "PASS",
+    "UT2": "PASS",
+    "UT3": "PASS"
+  }
+}
